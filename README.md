@@ -1,4 +1,4 @@
-# Week 9–10 — Restaurant Chooser (Final Polish)
+# Week 9–10 — Restaurant Chooser
 
 ## Overview
 This phase completes the Restaurant Chooser application by adding
